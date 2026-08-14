@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Form on sued.</title>
+		<link>http://192.168.2.128:1313/tags/form/</link>
+		<description>Recent content in Form on sued.</description>
+		<generator>Hugo</generator>
+		<language>en</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 11 Aug 2026 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="http://192.168.2.128:1313/tags/form/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Testpost</title>
+				<link>http://192.168.2.128:1313/posts/testpost/</link>
+				<pubDate>Tue, 11 Aug 2026 23:42:17 +0200</pubDate>
+				<guid>http://192.168.2.128:1313/posts/testpost/</guid>
+				<description>&lt;h2 id=&#34;hello-world&#34;&gt;Hello world&lt;/h2&gt;&#xA;&lt;p&gt;we are building a website&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;what do you think?&lt;/strong&gt;&lt;/p&gt;&#xA;&#xA;&#xA;&lt;!-- Shortcode &#39;video.html&#39; --&gt;&#xA;&lt;div class =&#34;md-embed video-container&#34;&gt;&#xA;  &lt;figure &gt;&#xA;    &lt;video type=&#34;video/mp4&#34; playsinline loop class=&#34;vid player&#34; preload=&#34;metadata&#34; data-poster=&#34;&#34;&gt;&#xA;      &lt;source src=&#34;http://192.168.2.128:1313/img/intro.mp4&#34;&gt;&#xA;      &lt;p&gt;&#xA;        Your browser does not support HTML5 video.&#xA;        Here is &lt;a href=&#34;http://192.168.2.128:1313/img/intro.mp4&#34;&gt;&#34;&gt;a link to download the video&lt;/a&gt;.&#xA;      &lt;/p&gt;&#xA;    &lt;/video&gt;&#xA;    &#xA;    &#xA;  &lt;/figure&gt;&#xA;&lt;/div&gt;</description>
+			</item>
+	</channel>
+</rss>

@@ -1,11 +1,25 @@
-.header {
-            font-family: "curve", serif;
-            font-weight: 700;
-            font-style: italic;
-        }
-        :root {
-            font-family: 'Avenir', sans-serif;
-        }
+.nav-main {
+    font-family: "curve", serif;
+    font-weight: 700;
+    font-style: italic;
+}
+
+.nav-title {
+    font-family: "curve", serif;
+    font-weight: 700;
+    font-style: italic;
+}
+
+.nav-other {
+    font-weight: normal;
+}
+.nav-ham {
+    max-width: 20px;
+    max-height: 20px;
+}
+:root {
+    font-family: 'Avenir', sans-serif;
+}
 
 
 .home-cover {
